@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>анкета студента</title>
+</head>
+<body>
+    <h1>Анкета студента</h1>
+    <h2>Персональна інформація</h2>
+    <div class="a">
+       <p>Повне ім'я: <input type="text" placeholder="Введіть ім'я"></p> 
+       <p> Email: <input type="email" placeholder="Введіть email"></p>
+       <p> Вік: <input type="number" placeholder="Введіть Ваш вік"></p>
+       <p> Пароль: <input type="password" placeholder="Введіть пароль"></p>
+       <p>Дата народження: <input type="date"></p>
+
+       <p>Гендер:</p>
+       <label>
+        <input type="radio"> Чоловіча
+      </label>
+      <label>
+        <input type="radio"> Жіноча
+      </label>
+      <label>
+        <input type="radio"> Інше
+      </label>
+
+       <p>Знання мов:</p>
+       <label>
+        <input type="checkbox"> Англійська
+      </label>
+    
+      <label>
+        <input type="checkbox"> Іспанська
+      </label>
+    
+      <label>
+        <input type="checkbox"> Німецька
+      </label>
+
+      <p>
+        <label for="country">Країна:</label>
+      <select id="country" name="country" required>
+        <option value="" disabled selected>Оберіть країну</option>
+        <option value="ua">Україна</option>
+        <option value="pl">Польща</option>
+        <option value="de">Німеччина</option>
+      </select>
+    </p>
+    </div>
+    <br>
+    <h1>Предмети в коледжі</h1>
+    <div class="b">
+          
+          
+          <label for="subjects">Предмети коледжу:</label>
+          <br>
+            <select id="subjects" name="subjects" multiple size="5">
+            <option value="math">Mathematics</option>
+            <option value="cs">Computer Science</option>
+            <option value="physics">Physics</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="english">English</option>
+            </select>
+            <br>
+            <label for="interest">Рівень інтересу до Комп'ютерних наук:</label>
+<input type="range" id="interest" name="interest" min="1" max="10" value="5">
+    </div>
+    <br>
+    <h1>Оцінка навичок</h1>
+    <div class="c">
+        <label for="skills">Опишіть свої навички:</label>
+        <br>
+        <textarea id="skills" name="skills" rows="6" cols="40" placeholder="Напишіть про свої навички..."></textarea>
+        <br>
+        <label for="resume">Завантажте резюме:</label>
+        <input type="file" id="resume" name="resume">
+        <br>
+        <label for="color">Оберіть улюблений колір:</label>
+        <input type="color" id="color" name="color" value="#0066cc">
+        <br>
+        <label for="study-time">Бажаний час навчання:</label>
+        <input type="time" id="study-time" name="study-time">
+    </div>
+    <br>
+    <input type="submit" value="Підтвердити">
+</body>
+</html>
